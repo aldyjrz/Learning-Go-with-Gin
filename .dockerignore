@@ -1,0 +1,25 @@
+# Binaries
+portfolio
+
+# Build files
+**/bin
+**/obj
+**/tmp
+
+# Go artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Editor files
+*.swp
+*.swo
+*.idea
+*.vscode
+*.DS_Store
+
+# Dependency caches
+pkg/mod
+pkg/sumdb
